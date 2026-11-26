@@ -9,6 +9,7 @@ a two-layer bibliometric and technical review based on Scopus (search date: Augu
 |---|---|
 | `search_string.md` | Search strings exactly as executed in Scopus, record counts, filters, screening criteria and how to reproduce the August 6, 2026 record set |
 | `corpus_125_scopus.csv` | The 125 documents included in Layer A (bibliometric analysis), Scopus export |
+| `screening_trace_634.csv` | Record-level trace of the 634 records retrieved by the refined query: bibliographic data as displayed by Scopus on November 26, 2026 and the selection outcome of each record |
 | `script.R` | Bibliometric analysis in R 4.6.1 with bibliometrix 5.4.1 |
 | `matriz_extraccion_capaB.csv` | Layer B extraction matrix (in Spanish): 27 shortlisted studies, 25 included and 2 excluded at extraction (column `Estado_final`) |
 | `estudios_capaB.md` | Abstracts and metadata of the 27 studies shortlisted for Layer B (in Spanish) |
@@ -25,8 +26,13 @@ and 40 by document type removed (562 screened by title and abstract); 437 exclud
 125 included in Layer A. For Layer B, 27 studies were shortlisted by purposive selection across method families and
 2 were excluded at extraction because the assessed object was not individuals' financial literacy, leaving 25.
 
-The record-level log with the exclusion code of each excluded record was not retained; exclusions are reported as
-counts per criterion.
+`screening_trace_634.csv` lists the 634 records and marks each one as included, not included, or removed before
+screening (publication stage, language or document type). It was regenerated on November 26, 2026 from the
+date-restricted Scopus search described in `search_string.md` and from the included corpus, because the original
+working sheet was not preserved. That sheet also held the exclusion code (E1, E2 or E3) of each excluded record,
+so exclusion reasons are available as counts per criterion. On November 26, 2026, 17 of the 25 records that were in
+press on August 6 were still in press; the other 8 had reached final publication stage and are among the 445
+records marked "Not included" (437 excluded at screening plus these 8), from which they cannot be told apart.
 
 ## License
 

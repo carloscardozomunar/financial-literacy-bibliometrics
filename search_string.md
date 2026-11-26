@@ -56,5 +56,30 @@ book chapters and reviews were kept). The remaining 562 records were screened by
 437 were excluded (E1 method mentioned but not applied or proposed, 83; E2 financial literacy or an equivalent
 construct not assessed, 160; E3 other financial domain, 194) and 125 were included.
 
-The record-level log with the exclusion code assigned to each excluded record was not retained. The 125 included
-records are listed in `corpus_125_scopus.csv`; exclusions are reported as counts per criterion.
+## Record-level trace
+
+`screening_trace_634.csv` lists the 634 records of Query 2 with the selection outcome of each one. It was
+regenerated on November 26, 2026 by running Query 2 with the date restriction above and applying the three filters
+with these Scopus expressions:
+
+```
+PUBSTAGE(final)
+LANGUAGE(english) OR LANGUAGE(spanish)
+DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch) OR DOCTYPE(re)
+```
+
+| Step | August 6, 2026 | November 26, 2026 (restricted) |
+|---|---|---|
+| Records of Query 2 | 634 | 634 |
+| Removed, article in press | 25 | 17 |
+| Removed, language | 7 | 7 |
+| Removed, document type | 40 | 40 |
+| Remaining | 562 | 570 |
+| Included in the final corpus | 125 | 125 |
+
+Eight records that were in press on August 6 had reached final publication stage by November 26. They were removed
+before screening in August, but in the regenerated trace they fall among the 445 records marked "Not included"
+(437 excluded at screening plus these 8) and cannot be told apart from them. The original working sheet, which also
+held the exclusion code of each excluded record, was not preserved; exclusion reasons are therefore reported as
+counts per criterion (E1 83, E2 160, E3 194). The 125 included records are also available with full Scopus metadata
+in `corpus_125_scopus.csv`.
