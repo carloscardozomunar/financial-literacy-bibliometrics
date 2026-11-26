@@ -2,6 +2,8 @@
 
 Seleccion de 27 estudios del corpus de 125. Orden: familia de metodo, luego anio.
 
+De los 27 preseleccionados, 2 se excluyeron durante la extraccion porque el objeto evaluado no es la alfabetizacion financiera de personas: Kadhim (2020), desempeno financiero de contratistas de obra, y Chiu (2025), puntuacion de noticias bursatiles. La Capa B del articulo comprende los 25 restantes.
+
 
 ---
 
